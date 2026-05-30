@@ -282,7 +282,7 @@ export default function LandingPage() {
         variant: "plain"}}
       tag="Get in Touch"
       title="Ready to Ride?"
-      description="Our team is here to help you find the perfect gear or get your bike serviced. Contact us today to elevate your cycling experience!"
+      description="Our team is here to help you find the perfect gear or get your bike serviced. Contact us today to elevate your cycling experience! You can reach us at info@mdbcyclemart.com or call us at 0112064632."
       buttons={[
         {
           text: "Call Us Now",          href: "tel:0112064632"},
